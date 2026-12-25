@@ -13,6 +13,12 @@ app.use(express.json({ limit: '32kb' }));
 app.use('/fonts/dm', express.static(resolve(import.meta.dirname, '../node_modules/@fontsource/dm-sans/files')));
 app.use('/fonts/playfair', express.static(resolve(import.meta.dirname, '../node_modules/@fontsource/playfair-display/files')));
 app.use(express.static(resolve(import.meta.dirname, '../public')));
+// Serve the main Twiggy Genie homepage
+app.get('/', (_req, res) => {
+  res.sendFile(
+    resolve(import.meta.dirname, '../public/index.html')
+  );
+});
 const mutate = fn => {
   const s = store.get();
   const result = fn(s);
