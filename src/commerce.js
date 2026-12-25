@@ -35,7 +35,12 @@ export function validateProfile(p) {
     fail('Enter valid latitude and longitude.');
   return { ...p, allergens: [...new Set(p.allergens.map(normalizeAllergen))] };
 }
-export function openStore(path = resolve(root, 'data/twiggy.sqlite')) {
+export function openStore(
+  path = process.env.TWIGGY_DB ||
+    (process.env.NODE_ENV === 'production'
+      ? '/tmp/twiggy.sqlite'
+      : resolve(root, 'data/twiggy.sqlite'))
+) {
   if (path !== ':memory:') mkdirSync(dirname(path), { recursive: true });
   const db = new DatabaseSync(path);
   db.exec('CREATE TABLE IF NOT EXISTS local_state (id INTEGER PRIMARY KEY, value TEXT NOT NULL)');
