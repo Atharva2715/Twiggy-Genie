@@ -1,0 +1,9 @@
+
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "functions": {
+    "src/server.js": {
+      "includeFiles": "dataset/twiggy_genie_v1/**"
+    }
+  }
+}
