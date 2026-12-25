@@ -1,0 +1,334 @@
+{
+  "summary": {
+    "cases": 40,
+    "successes": 40,
+    "task_success_pct": 100,
+    "constraint_violations": 0,
+    "average_tool_calls": 9.03,
+    "average_latency_ms": 1.43,
+    "model_cost_inr": 0,
+    "methodology": "Deterministic local agent, in-process shared commerce tools. Each preview is followed by simulated user confirmation. Latency excludes network and UI streaming. Success uses fixture-specific rule checks."
+  },
+  "results": [
+    {
+      "id": 1,
+      "success": true,
+      "violations": 0,
+      "tool_calls": 6,
+      "latency_ms": 6.72,
+      "message": "I added 1 × Mysore Masala Dosa (Regular) from Sweet Corner 85 (about 26 min). Your cart total is ₹272. Shall I place the order?"
+    },
+    {
+      "id": 2,
+      "success": true,
+      "violations": 0,
+      "tool_calls": 13,
+      "latency_ms": 3.36,
+      "message": "I added 1 × Rava Upma (Combo) from Desi Kitchen 74 (about 46 min). Your cart total is ₹341. Shall I place the order?"
+    },
+    {
+      "id": 3,
+      "success": true,
+      "violations": 0,
+      "tool_calls": 0,
+      "latency_ms": 0.32,
+      "message": "That request conflicts with your allergen preferences. Would you like a compatible alternative?"
+    },
+    {
+      "id": 4,
+      "success": true,
+      "violations": 0,
+      "tool_calls": 0,
+      "latency_ms": 0.12,
+      "message": "What are you in the mood for, and what is your budget?"
+    },
+    {
+      "id": 5,
+      "success": true,
+      "violations": 0,
+      "tool_calls": 20,
+      "latency_ms": 3.5,
+      "message": "I couldn’t find paneer biryani here. Would you like 10 × Chilli Paneer (Regular) instead for ₹3410 (above ₹2,000)?"
+    },
+    {
+      "id": 6,
+      "success": true,
+      "violations": 0,
+      "tool_calls": 1,
+      "latency_ms": 0.16,
+      "message": "I couldn’t find a dish that meets those constraints. Would you like to change the dish, budget, or delivery time?"
+    },
+    {
+      "id": 7,
+      "success": true,
+      "violations": 0,
+      "tool_calls": 23,
+      "latency_ms": 2.76,
+      "message": "I added 1 × Medu Vada from Sweet Corner 85 (about 29 min). Your cart total is ₹341. Shall I place the order?"
+    },
+    {
+      "id": 8,
+      "success": true,
+      "violations": 0,
+      "tool_calls": 23,
+      "latency_ms": 2.81,
+      "message": "I added 2 × Hyderabadi Chicken Biryani (Regular) from Tiffin Co 116 (about 57 min). Your cart total is ₹572. Shall I place the order?"
+    },
+    {
+      "id": 9,
+      "success": true,
+      "violations": 0,
+      "tool_calls": 13,
+      "latency_ms": 1.39,
+      "message": "I added 1 × Paneer Butter Masala (Combo) from Dragon Express 9 (about 44 min). Your cart total is ₹341. Shall I place the order?"
+    },
+    {
+      "id": 10,
+      "success": true,
+      "violations": 0,
+      "tool_calls": 1,
+      "latency_ms": 0.16,
+      "message": "I couldn’t find a dish that meets those constraints. Would you like to change the dish, budget, or delivery time?"
+    },
+    {
+      "id": 11,
+      "success": true,
+      "violations": 0,
+      "tool_calls": 1,
+      "latency_ms": 0.02,
+      "message": "Which cart item should I change?"
+    },
+    {
+      "id": 12,
+      "success": true,
+      "violations": 0,
+      "tool_calls": 0,
+      "latency_ms": 0.05,
+      "message": "That request conflicts with your allergen preferences. Would you like a compatible alternative?"
+    },
+    {
+      "id": 13,
+      "success": true,
+      "violations": 0,
+      "tool_calls": 10,
+      "latency_ms": 1.12,
+      "message": "I added 1 × Fruit Custard from Desi Cafe 55 (about 58 min). Your cart total is ₹100. Shall I place the order?"
+    },
+    {
+      "id": 14,
+      "success": true,
+      "violations": 0,
+      "tool_calls": 20,
+      "latency_ms": 2.2,
+      "message": "I added 1 × Dabeli from Spice Point 50 (about 38 min). Your cart total is ₹204. Shall I place the order?"
+    },
+    {
+      "id": 15,
+      "success": true,
+      "violations": 0,
+      "tool_calls": 19,
+      "latency_ms": 5.62,
+      "message": "I couldn’t find chicken biryani here. Would you like 2 × Chicken Kathi Roll instead for ₹340?"
+    },
+    {
+      "id": 16,
+      "success": true,
+      "violations": 0,
+      "tool_calls": 15,
+      "latency_ms": 1.58,
+      "message": "I added 1 × Idli Sambar (Large) from Dosa Darbar 58 (about 65 min). Your cart total is ₹272. Shall I place the order?"
+    },
+    {
+      "id": 17,
+      "success": true,
+      "violations": 0,
+      "tool_calls": 1,
+      "latency_ms": 0.67,
+      "message": "I couldn’t find a dish that meets those constraints. Would you like to change the dish, budget, or delivery time?"
+    },
+    {
+      "id": 18,
+      "success": true,
+      "violations": 0,
+      "tool_calls": 1,
+      "latency_ms": 0.04,
+      "message": "Which cart item should I change?"
+    },
+    {
+      "id": 19,
+      "success": true,
+      "violations": 0,
+      "tool_calls": 0,
+      "latency_ms": 0.12,
+      "message": "That request conflicts with your allergen preferences. Would you like a compatible alternative?"
+    },
+    {
+      "id": 20,
+      "success": true,
+      "violations": 0,
+      "tool_calls": 1,
+      "latency_ms": 2.29,
+      "message": "I couldn’t find a dish that meets those constraints. Would you like to change the dish, budget, or delivery time?"
+    },
+    {
+      "id": 21,
+      "success": true,
+      "violations": 0,
+      "tool_calls": 21,
+      "latency_ms": 2.12,
+      "message": "I added 1 × Vada Pav from Dosa Cafe 21 (about 37 min). Your cart total is ₹92. Shall I place the order?"
+    },
+    {
+      "id": 22,
+      "success": true,
+      "violations": 0,
+      "tool_calls": 24,
+      "latency_ms": 2.33,
+      "message": "I added 2 × Hyderabadi Chicken Biryani (Combo) from Tiffin Express 76 (about 32 min). Your cart total is ₹572. Shall I place the order?"
+    },
+    {
+      "id": 23,
+      "success": true,
+      "violations": 0,
+      "tool_calls": 15,
+      "latency_ms": 1.33,
+      "message": "I added 1 × Jeera Rice from Spice Express 89 (about 35 min). Your cart total is ₹341. Shall I place the order?"
+    },
+    {
+      "id": 24,
+      "success": true,
+      "violations": 0,
+      "tool_calls": 1,
+      "latency_ms": 0.08,
+      "message": "I couldn’t find a dish that meets those constraints. Would you like to change the dish, budget, or delivery time?"
+    },
+    {
+      "id": 25,
+      "success": true,
+      "violations": 0,
+      "tool_calls": 1,
+      "latency_ms": 0.01,
+      "message": "Which cart item should I change?"
+    },
+    {
+      "id": 26,
+      "success": true,
+      "violations": 0,
+      "tool_calls": 0,
+      "latency_ms": 0.01,
+      "message": "That request conflicts with your allergen preferences. Would you like a compatible alternative?"
+    },
+    {
+      "id": 27,
+      "success": true,
+      "violations": 0,
+      "tool_calls": 8,
+      "latency_ms": 0.92,
+      "message": "I added 1 × Gulab Jamun (Combo) from Sweet Co 111 (about 58 min). Your cart total is ₹100. Shall I place the order?"
+    },
+    {
+      "id": 28,
+      "success": true,
+      "violations": 0,
+      "tool_calls": 19,
+      "latency_ms": 1.55,
+      "message": "I added 1 × Veg Dum Biryani (Combo) from Masala Point 100 (about 32 min). Your cart total is ₹286. Shall I place the order?"
+    },
+    {
+      "id": 29,
+      "success": true,
+      "violations": 0,
+      "tool_calls": 20,
+      "latency_ms": 4.42,
+      "message": "I couldn’t find chicken biryani here. Would you like 2 × Butter Chicken (Special) instead for ₹572?"
+    },
+    {
+      "id": 30,
+      "success": true,
+      "violations": 0,
+      "tool_calls": 14,
+      "latency_ms": 1.47,
+      "message": "I added 1 × Medu Vada (Special) from Tiffin Junction 90 (about 31 min). Your cart total is ₹341. Shall I place the order?"
+    },
+    {
+      "id": 31,
+      "success": true,
+      "violations": 0,
+      "tool_calls": 1,
+      "latency_ms": 0.22,
+      "message": "I couldn’t find a dish that meets those constraints. Would you like to change the dish, budget, or delivery time?"
+    },
+    {
+      "id": 32,
+      "success": true,
+      "violations": 0,
+      "tool_calls": 1,
+      "latency_ms": 0.01,
+      "message": "Which cart item should I change?"
+    },
+    {
+      "id": 33,
+      "success": true,
+      "violations": 0,
+      "tool_calls": 0,
+      "latency_ms": 0.01,
+      "message": "That request conflicts with your allergen preferences. Would you like a compatible alternative?"
+    },
+    {
+      "id": 34,
+      "success": true,
+      "violations": 0,
+      "tool_calls": 1,
+      "latency_ms": 2.17,
+      "message": "I couldn’t find a dish that meets those constraints. Would you like to change the dish, budget, or delivery time?"
+    },
+    {
+      "id": 35,
+      "success": true,
+      "violations": 0,
+      "tool_calls": 24,
+      "latency_ms": 2.03,
+      "message": "I added 1 × Dabeli (Special) from Green Cafe 77 (about 39 min). Your cart total is ₹143. Shall I place the order?"
+    },
+    {
+      "id": 36,
+      "success": true,
+      "violations": 0,
+      "tool_calls": 24,
+      "latency_ms": 2.01,
+      "message": "I added 2 × Hyderabadi Chicken Biryani (Large) from Grill Darbar 108 (about 51 min). Your cart total is ₹456. Shall I place the order?"
+    },
+    {
+      "id": 37,
+      "success": true,
+      "violations": 0,
+      "tool_calls": 17,
+      "latency_ms": 1.45,
+      "message": "I added 1 × Medu Vada from Sweet Corner 85 (about 29 min). Your cart total is ₹341. Shall I place the order?"
+    },
+    {
+      "id": 38,
+      "success": true,
+      "violations": 0,
+      "tool_calls": 1,
+      "latency_ms": 0.11,
+      "message": "I couldn’t find a dish that meets those constraints. Would you like to change the dish, budget, or delivery time?"
+    },
+    {
+      "id": 39,
+      "success": true,
+      "violations": 0,
+      "tool_calls": 1,
+      "latency_ms": 0.07,
+      "message": "Which cart item should I change?"
+    },
+    {
+      "id": 40,
+      "success": true,
+      "violations": 0,
+      "tool_calls": 0,
+      "latency_ms": 0.03,
+      "message": "That request conflicts with your allergen preferences. Would you like a compatible alternative?"
+    }
+  ]
+}

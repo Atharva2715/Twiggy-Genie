@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f8f7f2">
+  <title>Twiggy Genie — Food discovery</title>
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/design-v2.css">
+</head>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 3c-9 0-16 3-16 11a6 6 0 0 0 6 6c8 0 10-9 10-17Z"/><path d="M3 22c3-7 7-11 14-15"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="m12 2 2.3 7.7L22 12l-7.7 2.3L12 22l-2.3-7.7L2 12l7.7-2.3L12 2Z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+    <symbol id="i-cart" viewBox="0 0 24 24"><path d="M5 8h14l1 13H4L5 8Z"/><path d="M9 9V6a3 3 0 0 1 6 0v3"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 2 3 6.4 7 .9-5.1 5 1.2 7-6.1-3.3-6.1 3.3 1.2-7L2 9.3l7-.9L12 2Z"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
+    <symbol id="i-list" viewBox="0 0 24 24"><path d="M8 6h13M8 12h13M8 18h13M3 6h1M3 12h1M3 18h1"/></symbol>
+  </svg>
+  <header class="site-header">
+    <div class="header-inner">
+      <button class="brand" id="home" aria-label="Twiggy home">
+        <span class="brand-mark"><svg viewBox="0 0 36 36" aria-hidden="true"><path d="M17 29V15C8 16 6 10 6 5c8 0 13 4 12 13C19 9 24 5 31 5c0 8-4 13-12 14v10Z" fill="currentColor"/><path d="m10 9 8 9m9-9-9 10" fill="none" stroke="#20533d" stroke-width="1.5"/></svg></span>
+        <span>Twiggy<span class="brand-dot">.</span></span>
+      </button>
+      <nav class="main-nav" aria-label="Main navigation">
+        <button class="nav-link active" id="discoverNav">Discover</button>
+        <button class="nav-link" id="ordersNav">My orders</button>
+        <button class="nav-link" id="genieNav"><svg class="icon"><use href="#i-spark"/></svg> Ask Genie</button>
+        <button class="nav-link mobile-cart" id="mobileCartBtn"><svg class="icon"><use href="#i-cart"/></svg> Cart</button>
+      </nav>
+      <div class="header-actions">
+        <button class="location-button" id="locationBtn"><svg class="icon"><use href="#i-pin"/></svg><span id="cityLabel">Bengaluru</span><svg class="icon small"><use href="#i-down"/></svg></button>
+        <button class="avatar" id="profileBtn" aria-label="Edit food profile"><svg class="icon"><use href="#i-user"/></svg></button>
+      </div>
+    </div>
+  </header>
+  <main class="page">
+    <div class="layout">
+      <div class="primary">
+        <section class="hero" aria-labelledby="heroTitle">
+          <div class="hero-art" aria-hidden="true"><img src="/photos/veg-biryani.jpg" alt=""><span class="photo-caption">Featured · Vegetable biryani</span></div>
+          <div class="hero-content">
+            <div class="eyebrow"><svg class="icon"><use href="#i-spark"/></svg> TWIGGY GENIE</div>
+            <h1 id="heroTitle">Find your next <em>favourite.</em></h1>
+            <p>Discover dishes, ask food questions, and order with Genie.</p>
+          </div>
+          <form class="ask-form" id="askForm">
+            <svg class="icon"><use href="#i-spark"/></svg>
+            <input id="askInput" aria-label="Ask Genie" placeholder="Ask about food or find a meal…" autocomplete="off" maxlength="1000">
+            <button type="submit" aria-label="Send to Genie"><svg class="icon"><use href="#i-arrow"/></svg></button>
+          </form>
+          <div class="suggestions">
+            <span>Try asking</span>
+            <button data-prompt="What is biryani?">What is biryani?</button>
+            <button data-prompt="Suggest a light vegetarian lunch">Light lunch</button>
+            <button data-prompt="Suggest something spicy under 300">Spicy under ₹300</button>
+          </div>
+        </section>
+        <section class="chat-panel" id="chatPanel" hidden aria-label="Genie conversation">
+          <div class="section-bar"><div class="panel-heading"><svg class="icon"><use href="#i-spark"/></svg><h2>Genie chat</h2></div><button class="icon-button" id="hideChat" aria-label="Close chat"><svg class="icon"><use href="#i-close"/></svg></button></div>
+          <div id="messages" aria-live="polite"></div>
+          <div class="chat-actions" id="chatActions" hidden><button id="yesBtn" class="primary-button">Yes, confirm</button><button id="noBtn" class="secondary-button">No, thanks</button></div>
+          <form class="chat-form" id="chatForm"><input id="chatInput" placeholder="Continue the conversation…" aria-label="Continue chat" maxlength="1000"><button class="icon-button" aria-label="Send message"><svg class="icon"><use href="#i-arrow"/></svg></button></form>
+        </section>
+        <section class="discover" id="discoverSection">
+          <div class="section-bar">
+            <div><div class="section-kicker">YOUR LOCAL FOOD EDIT</div><h2>Explore the menu</h2></div>
+            <button class="search-toggle icon-button" id="searchToggle" aria-label="Search menu"><svg class="icon"><use href="#i-search"/></svg></button>
+          </div>
+          <form id="searchForm" class="search-form" hidden><input id="searchInput" placeholder="Search restaurants or cuisines" aria-label="Search restaurants"><button class="primary-button">Search</button></form>
+          <div class="filters" id="filters" aria-label="Cuisine filters"></div>
+          <div class="food-grid" id="foodGrid"></div>
+          <p class="empty-results" id="emptyResults" hidden>No matching meals here. Try another cuisine or update your food profile.</p>
+        </section>
+      </div>
+      <aside class="sidebar">
+        <section class="side-card cart-card">
+          <div class="section-bar"><div class="panel-heading"><span class="panel-icon"><svg class="icon"><use href="#i-cart"/></svg></span><h2>Your cart</h2></div><span class="count" id="cartCount">0</span></div>
+          <div id="cartBody"></div>
+        </section>
+        <section class="side-card profile-card">
+          <div class="section-bar"><div class="panel-heading"><span class="profile-leaf"><svg class="icon"><use href="#i-leaf"/></svg></span><h2>Food profile</h2></div><button id="editProfile" class="text-button">Edit</button></div>
+          <p>Genie uses these preferences when finding meals for you.</p>
+          <div class="profile-tags" id="profileTags"></div>
+        </section>
+        <section class="side-card guide-card">
+          <div class="panel-heading"><span class="guide-icon"><svg class="icon"><use href="#i-spark"/></svg></span><h2>Genie’s food guide</h2></div>
+          <p>Curious about a dish? Explore flavours, ingredients and pairings.</p>
+          <button class="guide-link" data-prompt="What goes with dosa?">Explore food pairings <svg class="icon"><use href="#i-arrow"/></svg></button>
+        </section>
+      </aside>
+    </div>
+    <footer><span class="footer-brand">Twiggy Genie</span><button id="creditsBtn">Photography credits</button></footer>
+  </main>
+  <dialog id="modal"><div class="modal-inner"><div class="modal-top"><h2 id="modalTitle"></h2><button id="closeModal" class="icon-button" aria-label="Close dialog"><svg class="icon"><use href="#i-close"/></svg></button></div><div id="modalBody"></div></div></dialog>
+  <div class="toast" id="toast" role="status"></div>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
